@@ -7,28 +7,28 @@ This repository contains code to visualize the current status of literature exam
 
 # Summaries and Visualizations of Database - Real World (RW) and Lab Generated (LG)
 
-## Determine the number of metals and chemicals present in EPA TSCA
+### Determine the number of metals and chemicals present in EPA TSCA
 
-## Create bar chart with number of studies per region
+### Create bar chart with number of studies per region
 Figure 1
 
-## Reorganize data frame
+### Reorganize data frame
 Supplemental Table S4
 
-## Determine number of chemicals shared by LG and RW
+### Determine number of chemicals shared by LG and RW
 
-## Heat map
+### Heat map
 Figure 2 - Panel A
 
-# Comparison between Real World and Lab Gen
+## Comparison between Real World and Lab Gen
 
-## ClassyFire Taxonomical Analysis - All RW Chems (with InChiKeys)
+### ClassyFire Taxonomical Analysis - All RW Chems (with InChiKeys)
 
-## Heat map
+### Heat map
 Figure 2 - Panel B
 
-# Create another zoomed out heat map with trinary levels (i.e. D, ND, NE)
+### Create another zoomed out heat map with trinary levels (i.e. D, ND, NE)
 Figure 3
 
-# Create a separate version of dataframe with trinary levels for Supplemental Table 
+## Create a separate version of dataframe with trinary levels for Supplemental Table 
 Supplementary Table S5
