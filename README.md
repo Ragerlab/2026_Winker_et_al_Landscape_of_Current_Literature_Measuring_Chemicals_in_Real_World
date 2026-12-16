@@ -3,7 +3,7 @@ This code was generated to support the manuscript titled "Landscape of Current L
 
 > Raquel Winker, Chloe K. Chou, Victoria Carberry, Jason D. Surratt, Elise Hickman, Julia E. Rager; Landscape of Current Literature Measuring Chemicals in Real-World and Lab-Generated Smoke Emissions Related to Wildfires. ACS EST Air 2026; https://doi.org/10.1021/acsestair.6c00388
 
-This repository contains code to visualize the current status of literature examining both real-world and lab-generated wildfire smoke chemical signatures. 
+This repository contains code to visualize the current status of literature examining both real-world and lab-generated wildfire smoke chemical signatures. The folder titled "1_InputData" contains chemical reporting data from the 27 included publications in both presence and absence form as well as measured/not measured/not evaluated.
 
 # Summaries and Visualizations of Database - Real World (RW) and Lab Generated (LG)
 
